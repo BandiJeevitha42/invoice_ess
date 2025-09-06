@@ -169,7 +169,7 @@ export const generateInvoicePDF = async (data: InvoiceData): Promise<void> => {
           const stampW = 42;
           const stampH = 42;
           const stampX = pageWidth - margin - stampW;
-          const stampY = yPosition - 0; // align near header bar
+          const stampY = yPosition - 0; 
           pdf.addImage(stampImg, 'PNG', stampX, stampY, stampW, stampH);
         } catch {}
       }
