@@ -153,7 +153,7 @@ export const generateInvoicePDF = async (data: InvoiceData): Promise<void> => {
     pdf.setFont('helvetica', 'bold');
     pdf.setFontSize(12);
     pdf.text('INVOICE DETAILS', margin + 5, yPosition + 6);
-
+//STATUS
     // Status stamp/logo at right side of the invoice details header
     if (data.printLogStatus) {
       const status = data.printLogStatus.toLowerCase();
